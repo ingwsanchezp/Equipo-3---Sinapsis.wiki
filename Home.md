@@ -1,1 +1,1 @@
-Welcome to the Equipo-3---Sinapsis wiki!
+Bienvenido a la wiki del proyecto Sistema Integrado de Operaciones (SIO) para CCP, desarrollado por el Equipo 3 (Sinopsis).
